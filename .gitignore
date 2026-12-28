@@ -1,0 +1,27 @@
+*.DS_Store
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Claude Code
+.claude/
+
+# Node.js and npm
+node_modules/
+
+# Jekyll
+.bundle/
+.jekyll-cache/
+.sass-cache/
+_site/
+vendor/
+
+# Generated output
+_compiled/
+_coverage/
+_dist/
+_doc/
